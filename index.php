@@ -18,8 +18,10 @@
 
     }
 
-    if(!empty($login)) {
-        
+    if(!empty($login) && !empty($password)) {
+        echo"hello $login your password is $password";
+    } else {
+        echo "LOgin et Password sont Obligatoires";
     }
     
     ?>
